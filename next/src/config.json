@@ -1,0 +1,27 @@
+{
+  "app": "Windoze",
+  "description": "Local Development Environment",
+  "repo": "https://github.com/javascript-pro/windoze",
+  "persist": false,
+  "tooltips": false,
+  "themes": {
+    "dark": {
+      "mode": "dark",
+      "primary": "#1db2d3",
+      "secondary": "#2C616D",
+      "border": "#000",
+      "background": "#001321",
+      "paper": "#052841",
+      "text": "#FFFFFF"
+    },
+    "light": {
+      "mode": "light",
+      "primary": "#0089A7",
+      "secondary": "#C4DBE0",
+      "border": "#ccc",
+      "background": "#FFF",
+      "paper": "#FAFDFD",
+      "text": "#000"
+    }
+  }
+}
