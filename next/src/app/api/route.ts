@@ -6,14 +6,13 @@ export async function GET() {
   try {
     // Hello
     return NextResponse.json({
-      title: `EllaAPI`,
-      description: 'Endpoints für EllaAPI',
+      title: `WindozeAPI`,
+      description: 'Endpoints für WindozeAPI',
       severity: 'success',
       time: Date.now(),
       data: {
         // db: `${DB_PATH_MS}/test`,
         // next: ELLA_NEXT,
-        schema: `${ELLA_API}/schema`,
         schema2: `${ELLA_API}/schema/v2`,
       }
     });
